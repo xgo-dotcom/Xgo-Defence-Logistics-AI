@@ -1,4 +1,4 @@
-# SAFETY.md — Garland Defence Logistics AI Starter
+# SAFETY.md — Xgo Defence Logistics AI Starter
 
 Read this before using the tool.
 

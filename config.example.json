@@ -1,7 +1,15 @@
 {
   "_note": "Example config only. No real keys, no real systems, no classified data.",
   "data_file": "sample_data.json",
-  "maintenance_warning_days": 14,
   "date_format": "YYYY-MM-DD",
-  "timezone": "Australia/Brisbane"
+  "demo_date": "2026-12-10",
+  "gemini": {
+    "api_key": "",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "model": "gemini-3.8-flash",
+    "pro_model": "gemini-3-pro"
+  },
+  "maintenance_warning_days": 14,
+  "timezone": "Australia/Brisbane",
+  "version": "1.3.2"
 }
